@@ -12,6 +12,7 @@ vim.lsp.enable("stylua")
 vim.lsp.enable("cssls")
 vim.lsp.enable("tailwindcss")
 vim.lsp.enable("jdtls")
+vim.lsp.enable("asm_lsp")
 
 vim.lsp.config("phpantom_lsp", {
 	root_markers = {

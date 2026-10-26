@@ -12,6 +12,13 @@ return {
 	{
 		"stevearc/conform.nvim",
 		opts = {
+			formatters = {
+				nasmfmt = {
+					command = "nasmfmt",
+					args = { "-ii", "4", "-ci", "32", "$FILENAME" },
+					stdin = false,
+				},
+			},
 			formatters_by_ft = {
 				c = { "clang-format" },
 				typescript = { "prettierd" },
@@ -21,6 +28,7 @@ return {
 				json = { "prettierd" },
 				html = { "prettierd" },
 				vue = { "prettierd" },
+				asm = { "nasmfmt" },
 			},
 			default_format_opts = {
 				lsp_format = "fallback",

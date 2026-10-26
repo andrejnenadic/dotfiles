@@ -12,6 +12,8 @@ langs = {
 	"json",
 	"vue",
 	"php",
+  "nasm",
+  "asm",
 }
 
 require("nvim-treesitter").install(langs)
