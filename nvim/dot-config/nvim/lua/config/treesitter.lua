@@ -15,6 +15,7 @@ langs = {
 	"nasm",
 	"asm",
 	"markdown",
+	"zig",
 }
 
 require("nvim-treesitter").install(langs)

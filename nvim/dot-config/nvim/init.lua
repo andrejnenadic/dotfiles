@@ -12,17 +12,14 @@ vim.opt.cursorline = true
 vim.opt.wrap = false
 
 vim.diagnostic.config({
-    virtual_text = true
+	virtual_text = true,
 })
-vim.keymap.set("n", "<leader>e", vim.diagnostic.open_float)
-vim.keymap.set("n", "[d", vim.diagnostic.goto_prev)
-vim.keymap.set("n", "]d", vim.diagnostic.goto_next)
 
 -- sync clipboard between os and nvim
 vim.api.nvim_create_autocmd("UIEnter", {
-    callback = function()
-        vim.o.clipboard = "unnamedplus"
-    end
+	callback = function()
+		vim.o.clipboard = "unnamedplus"
+	end,
 })
 
 -- Case-insensitive searching UNLESS \C or one or more capital letters in the search term
@@ -39,13 +36,14 @@ vim.o.confirm = true
 
 -- Highlight when yanking (copying) text.
 vim.api.nvim_create_autocmd("TextYankPost", {
-    desc = "Highlight when yanking (copying) text",
-    callback = function()
-        vim.hl.on_yank()
-    end
+	desc = "Highlight when yanking (copying) text",
+	callback = function()
+		vim.hl.on_yank()
+	end,
 })
 
 require("config.oil")
 require("config.lsp")
 require("config.treesitter")
 require("config.telescope")
+require("config.keybinds")
