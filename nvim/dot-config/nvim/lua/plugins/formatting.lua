@@ -29,6 +29,8 @@ return {
 				html = { "prettierd" },
 				vue = { "prettierd" },
 				asm = { "nasmfmt" },
+				markdown = { "markdownfmt" },
+				zig = { "zigfmt" },
 			},
 			default_format_opts = {
 				lsp_format = "fallback",
